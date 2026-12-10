@@ -1,16 +1,16 @@
 # Eren Erarslan
 
-I build web applications with Angular and ASP.NET Core, and write Java projects that explore algorithms, games, and data management.
+I build web applications and Java projects across task management, business tools, desktop software, and small games.
 
 ## Languages & tools
 
 | Area | Technologies |
 | :--- | :--- |
 | Languages | C# · TypeScript · Java |
-| Web | Angular · HTML · CSS |
-| Backend | .NET · ASP.NET Core Web API · SignalR · JWT |
-| Data | Microsoft SQL Server (MSSQL) · MySQL · Entity Framework Core |
-| Testing & tooling | Vitest · npm · Git |
+| Web | Angular · Spring Boot · Thymeleaf · HTML · CSS |
+| Backend | .NET · ASP.NET Core Web API · Spring MVC · SignalR · JWT |
+| Data | Microsoft SQL Server (MSSQL) · MySQL · Entity Framework Core · Spring Data JPA · JDBC |
+| Desktop & tooling | Java Swing · Maven · Vitest · npm · Git |
 
 ## Featured project · TaskTracker+
 
@@ -21,7 +21,7 @@ A workspace for organizing personal and team tasks, with board and calendar view
 
 ## More projects
 
-- **[Company Manager](https://github.com/ErenErarslan322/CompanyManager)** · Java application for managing departments and their employees.
-- **[Minesweeper Game](https://github.com/ErenErarslan322/MinesweeperGame)** · Java game with a 5 × 5 grid and a points system for safe guesses.
-- **[Basic Ranking System](https://github.com/ErenErarslan322/Basic-RankingSystem)** · Java program for ranking scores and looking up their positions.
-- **[Library Management System](https://github.com/ErenErarslan322/Library-Management-System)** · Java Swing desktop app for managing books, members, and loans in MySQL.
+- **[Company Manager](https://github.com/ErenErarslan322/CompanyManager)** · Spring Boot web app for managing departments and employees, built with Thymeleaf, Spring Data JPA, and MySQL.
+- **[Minesweeper Game](https://github.com/ErenErarslan322/MinesweeperGame)** · Java console game with a 5 × 5 grid and points for safe guesses.
+- **[Basic Ranking System](https://github.com/ErenErarslan322/Basic-RankingSystem)** · Java command-line program that ranks numbers and finds their positions.
+- **[Library Management System](https://github.com/ErenErarslan322/Library-Management-System)** · Java Swing desktop app for managing books, members, and loans with JDBC and MySQL.
