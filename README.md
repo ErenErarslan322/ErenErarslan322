@@ -6,11 +6,11 @@ I build web applications and Java projects across task management, business tool
 
 | Area | Technologies |
 | :--- | :--- |
-| Languages | C# · TypeScript · Java |
-| Interfaces | Angular · HTML · CSS · Java Swing |
-| Backend | ASP.NET Core · Spring Boot · SignalR · JWT · SMTP |
-| Data | Microsoft SQL Server · MySQL · Entity Framework Core · Spring Data JPA |
-| Tools | Maven · Git |
+| Languages | C# · TypeScript · JavaScript · Java · PHP |
+| Frontend | Angular · HTML · CSS ·  |
+| Backend | ASP.NET Core · Spring Boot · SignalR · JWT · |
+| DataBase | Microsoft SQL Server · MySQL · Entity Framework Core · Spring Data JPA |
+| Tools | GitHub · Postman · NuGet/npm|
 
 ## Featured project · TaskTracker+
 
