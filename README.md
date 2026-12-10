@@ -16,8 +16,8 @@ I build web applications with Angular and ASP.NET Core, and write Java projects 
 
 A workspace for organizing personal and team tasks, with board and calendar views, chat, and real-time notifications.
 
-- **[Frontend](https://github.com/ErenErarslan322/TaskTrackerUI)** · Angular and TypeScript interface for planning work and collaborating with teammates.
-- **[Backend](https://github.com/ErenErarslan322/TaskTrackerAPI)** · ASP.NET Core API for accounts, teams, and tasks, with SQL Server storage and live updates via SignalR.
+- **[TaskTrackerUI](https://github.com/ErenErarslan322/TaskTrackerUI) (Frontend)** · Angular and TypeScript interface for planning work and collaborating with teammates.
+- **[TaskTrackerAPI](https://github.com/ErenErarslan322/TaskTrackerAPI) (Backend)** · ASP.NET Core API for accounts, teams, and tasks, with SQL Server storage and live updates via SignalR.
 
 ## More projects
 
