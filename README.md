@@ -9,7 +9,7 @@ I build web applications with Angular and ASP.NET Core, and write Java projects 
 | Languages | C# · TypeScript · Java |
 | Web | Angular · HTML · CSS |
 | Backend | .NET · ASP.NET Core Web API · SignalR · JWT |
-| Data | SQL Server · Entity Framework Core |
+| Data | Microsoft SQL Server (MSSQL) · MySQL · Entity Framework Core |
 | Testing & tooling | Vitest · npm · Git |
 
 ## Featured project · TaskTracker+
