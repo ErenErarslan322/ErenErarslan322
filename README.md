@@ -24,4 +24,4 @@ A workspace for organizing personal and team tasks, with board and calendar view
 - **[Company Manager](https://github.com/ErenErarslan322/CompanyManager)** · Java application for managing departments and their employees.
 - **[Minesweeper Game](https://github.com/ErenErarslan322/MinesweeperGame)** · Java game with a 5 × 5 grid and a points system for safe guesses.
 - **[Basic Ranking System](https://github.com/ErenErarslan322/Basic-RankingSystem)** · Java program for ranking scores and looking up their positions.
-- **[Library Management System](https://github.com/ErenErarslan322/Library-Management-System)** · Tracks books, borrowers, and return dates. Source archive available in the repository.
+- **[Library Management System](https://github.com/ErenErarslan322/Library-Management-System)** · Java Swing desktop app for managing books, members, and loans in MySQL.
