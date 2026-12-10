@@ -6,18 +6,19 @@ I build web applications and Java projects across task management, business tool
 
 | Area | Technologies |
 | :--- | :--- |
-| Languages | C# · TypeScript · Java |
-| Web | Angular · Spring Boot · Thymeleaf · HTML · CSS |
-| Backend | .NET · ASP.NET Core Web API · Spring MVC · SignalR · JWT |
-| Data | Microsoft SQL Server (MSSQL) · MySQL · Entity Framework Core · Spring Data JPA · JDBC |
+| Languages | C# · TypeScript · Java · SQL |
+| Frontend | Angular · RxJS · Thymeleaf · HTML · CSS |
+| Backend | .NET · ASP.NET Core Web API · REST APIs · Spring Boot · Spring MVC · SignalR |
+| Data | Microsoft SQL Server (MSSQL) · MySQL · Entity Framework Core · EF Core migrations · Spring Data JPA · JDBC |
+| Authentication & email | JWT · SMTP · email verification · password reset · rate limiting |
 | Desktop & tooling | Java Swing · Maven · Vitest · npm · Git |
 
 ## Featured project · TaskTracker+
 
-A workspace for organizing personal and team tasks, with board and calendar views, chat, and real-time notifications.
+A full-stack workspace for personal and team tasks, with board and calendar views, chat, and real-time notifications.
 
 - **[TaskTrackerUI](https://github.com/ErenErarslan322/TaskTrackerUI) (Frontend)** · Angular and TypeScript interface for planning work and collaborating with teammates.
-- **[TaskTrackerAPI](https://github.com/ErenErarslan322/TaskTrackerAPI) (Backend)** · ASP.NET Core API for accounts, teams, and tasks, with SQL Server storage and live updates via SignalR.
+- **[TaskTrackerAPI](https://github.com/ErenErarslan322/TaskTrackerAPI) (Backend)** · ASP.NET Core API with SQL Server and EF Core, JWT authentication, SMTP-based email verification and password reset, rate limiting, and live updates via SignalR.
 
 ## More projects
 
